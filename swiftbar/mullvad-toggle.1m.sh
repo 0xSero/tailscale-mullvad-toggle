@@ -4,7 +4,8 @@
 # <swiftbar.author>0xSero</swiftbar.author>
 # <swiftbar.desc>Toggle Tailscale Mullvad exit nodes from the macOS menu bar.</swiftbar.desc>
 
-CLI="${TS_MULLVAD_CLI:-$HOME/.local/bin/ts-mullvad}"
+PREFIX="${TS_MULLVAD_PREFIX:-$HOME/.local}"
+CLI="${TS_MULLVAD_CLI:-$PREFIX/bin/ts-mullvad}"
 if [[ ! -x "$CLI" ]]; then
   echo "Mullvad Setup"
   echo "---"
