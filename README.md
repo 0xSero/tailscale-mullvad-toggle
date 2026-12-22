@@ -79,6 +79,8 @@ The installer places one plugin file in:
 
 SwiftBar expects executable scripts in its plugin folder. See the [SwiftBar project](https://github.com/swiftbar/SwiftBar).
 
+If you installed with a custom `TS_MULLVAD_PREFIX`, set the same variable in SwiftBar's environment so the plugin can find `$TS_MULLVAD_PREFIX/bin/ts-mullvad`. Setting `TS_MULLVAD_CLI` to the full executable path takes precedence. By default the plugin uses `~/.local/bin/ts-mullvad`.
+
 ## Troubleshooting
 
 Run:
